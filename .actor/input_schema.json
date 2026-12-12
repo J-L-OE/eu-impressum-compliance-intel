@@ -1,0 +1,46 @@
+{
+  "title": "EU Impressum & Compliance Intel Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs",
+      "type": "array",
+      "description": "List of company website URLs or direct Impressum URLs to analyze (e.g. https://www.hetzner.com).",
+      "editor": "stringList",
+      "prefill": [
+        "https://www.hetzner.com",
+        "https://www.heise.de"
+      ]
+    },
+    "enableViesValidation": {
+      "title": "Validate EU VAT ID via official VIES API",
+      "type": "boolean",
+      "description": "When enabled, extracted EU VAT IDs are verified live against the European Commission VIES REST API.",
+      "default": true
+    },
+    "enableComplianceAudit": {
+      "title": "Run § 5 DDG & DNS/AI Compliance Audit",
+      "type": "boolean",
+      "description": "Computes a § 5 DDG completeness score (0-100) and checks HTTPS, MX, SPF, DMARC, robots.txt, and llms.txt.",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "Number of websites to process in parallel.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "requestTimeoutSecs": {
+      "title": "Request Timeout (seconds)",
+      "type": "integer",
+      "description": "HTTP timeout per request in seconds.",
+      "default": 15,
+      "minimum": 5,
+      "maximum": 45
+    }
+  },
+  "required": ["urls"]
+}

@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU Impressum & Compliance Intel Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Extracted Legal & Compliance Data",
+      "description": "Structured EU/DACH Impressum data, VIES VAT validation status, § 5 DDG score, and DNS health.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

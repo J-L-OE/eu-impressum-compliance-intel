@@ -1,0 +1,19 @@
+{
+  "name": "eu-impressum-compliance-intel",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Fast, HTTP-only EU & DACH Impressum extractor with live EU VIES VAT validation, § 5 DDG compliance scoring, and DNS/AI-readiness audit.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/run-tests.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "cheerio": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

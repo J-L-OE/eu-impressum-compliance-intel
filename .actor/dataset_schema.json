@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Impressum & Compliance Overview",
+      "transformation": {
+        "fields": [
+          "domain",
+          "status",
+          "companyName",
+          "legalForm",
+          "vatId",
+          "viesValid",
+          "registerNumber",
+          "emails",
+          "complianceScore",
+          "impressumUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": { "label": "Domain", "format": "text" },
+          "status": { "label": "Status", "format": "text" },
+          "companyName": { "label": "Company", "format": "text" },
+          "legalForm": { "label": "Legal Form", "format": "text" },
+          "vatId": { "label": "VAT ID", "format": "text" },
+          "viesValid": { "label": "VIES Valid", "format": "boolean" },
+          "registerNumber": { "label": "Register", "format": "text" },
+          "emails": { "label": "Emails", "format": "array" },
+          "complianceScore": { "label": "DDG Score", "format": "number" },
+          "impressumUrl": { "label": "Impressum URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

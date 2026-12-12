@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-impressum-compliance-intel",
+  "title": "EU Impressum & Compliance Intel (VIES VAT + § 5 DDG + DNS)",
+  "description": "Extracts structured corporate data from EU/DACH legal notices (Impressum / Imprint / Mentions Légales), validates VAT IDs live via the official EU Commission VIES API, scores § 5 DDG compliance, and audits MX/SPF/DMARC & llms.txt.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 300,
+    "memoryMbytes": 256
+  },
+  "dockerfile": "../Dockerfile"
+}
